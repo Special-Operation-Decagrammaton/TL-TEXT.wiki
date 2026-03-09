@@ -50,7 +50,7 @@ Example
 2076841881-DescriptionJp = "Increases Crit Damage by [c][007eff]14%[-][/c]"
 ```
 
-# 3. LocalizeExcel
+## 3. LocalizeExcel
 This is an excel for translating UI text such as Main Screen Text, Description Text, Popup Text, etc.
 
 Format for this Text:
