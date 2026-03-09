@@ -30,11 +30,11 @@ These tags can be used within dialogue strings to modify the appearance of the t
 Choices are defined using bracketed tags at the end of a dialogue line or as standalone entries.
 
 *   **Standard Choice `[s]`**: Displays a button. After the player clicks it, the text typically remains in the dialogue log.
-    *   *Format:* `[s]選択肢のテキスト`
+    *   *Format:* `[s]\"選択肢のテキスト\"`
 *   **Hidden Selection `[ns]`**: Displays a button, but the text is **not** repeated in the dialogue log after selection.
-    *   *Format:* `[ns]選択肢のテキスト`
+    *   *Format:* `[ns]\"選択肢のテキスト\"`
 *   **Targeting**: If a choice needs to jump to a specific branch, a number can be included.
-    *   *Format:* `[s101]あっちに行ってみよう`
+    *   *Format:* `[s101]\"あっちに行ってみよう\"`
 
 ---
 
