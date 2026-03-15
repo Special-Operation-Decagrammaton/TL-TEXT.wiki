@@ -1,4 +1,11 @@
+# Excel Localization Documentation
+
 This document provides a comprehensive guide to the translation and localization files used for the game’s text assets. All localization files follow a **TOML-based format** where specific keys or IDs are mapped to text strings.
+
+### 🔍 Student ID Lookup
+Many files in this repository (Sections 6–10) use numerical **Character IDs** (e.g., `10129`, `10015`) as filenames or key prefixes. If you do not know which student a file belongs to, you can look up the ID on **[SchaleDB Students List](https://schaledb.com/student)**.
+
+*   **Dont forget to enable "Show Item IDs" in SchaleDB Settings to see the Character IDs.**
 
 ---
 
