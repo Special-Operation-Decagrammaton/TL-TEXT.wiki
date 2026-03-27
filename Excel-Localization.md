@@ -87,6 +87,33 @@ Used for translating specific entities like Character Names (in lists), Items, F
 ## 5. ScenarioScript
 Contains scripts for game stories (Main, Sub, Bond, and Event stories). Files are split by **Group ID** (e.g., `1013502.toml`).
 
+### Catalog for GroupIds
+```bash
+1EE = Introduction
+2EE = Total Assault + Boss Introduction
+3EE = Tactical Challenge Introduction
+4EE = Shop Introduction
+5EE = Crafting Introduction
+6EE = Joint Firing Drill Introduction
+7EE = Tasks Introduction
+8EE = Grand Assault Introduction
+9EE = Final Restriction Introduction
+CCEE = Club Story
+VCCEE = Main Story (School Volume)
+VVCCEE = Main Story+ (Volume F)
+1XXXXEE - 2XXXXEE = Character Bond Story
+100XXXXX = Event Story
+110XXXXX= Minigame Story
+70XXXXXX = Mini Story
+80XXXXXX = Valentine Story
+90XXXXXX = Special Story (Volume Ex)
+XXX00XXXXXX = Mini Open World Story
+
+V = Volume
+C = Chapter
+E = Episode
+```
+
 *   **Format:** `GROUPID-LINES = "TEXT"`
 *   **Note:** Missing line numbers are usually reserved for game engine scripts (scenes, effects, etc.).
 
