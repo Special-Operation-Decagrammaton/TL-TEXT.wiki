@@ -7,7 +7,7 @@ This document explains the architecture, repository roles, branch workflow, and 
 ## 1. Repositories & Their Roles
 
 ### What is the difference between `TL-TEXT` and `RAW-TEXT`?
-* **`BA-TL-TEXT` (`TL-TEXT`):** The **input** repository. It contains the actual translated TOML localization files used by the build tool (`Malkuth`) to patch the game assets.
+* **`BA-TL-TEXT` (`TL-TEXT`):** The **input** repository. It contains the actual translated TOML localization files used by the build tool to patch the game assets.
 * **`BA-RAW-TEXT` (`RAW-TEXT`):** The **reference** repository. It stores automated dumps of raw text assets extracted from both Global (GL) and Japanese (JP) game clients, along with diffs of untranslated text. Translators use this as a reference baseline to author new translations to be committed into `TL-TEXT`.
 
 ---
