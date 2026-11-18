@@ -39,7 +39,7 @@ The `main` branch of both `TL-TEXT` and `RAW-TEXT` runs an automated comparison 
 #### Multi-Language Branches (`ru_ru`, `pt_br`, etc.)
 * **What they are:** Independent community translation branches targeting specific regional languages (e.g. Russian, Brazilian Portuguese).
 * **Fallback Chain:** Each branch configures a fallback hierarchy:
-  $$\text{Target Language (e.g. ru\_ru)} \longrightarrow \text{Fallback (en-ext)} \longrightarrow \text{Base (en-ori / JP)}$$
+  > `Target Language (e.g. ru_ru)` &rarr; `Fallback (en-ext)` &rarr; `Base (en-ori / JP)`
 * **Why this matters:** When a regional branch is still work-in-progress, any line not yet translated in that language automatically falls back to `en-ext` (English) instead of reverting to untranslated Japanese.
 
 ---
