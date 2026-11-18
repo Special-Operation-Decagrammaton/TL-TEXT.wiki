@@ -16,3 +16,6 @@ A comprehensive guide for the **TextJp** column. Covers dialogue syntax, player 
 
 #### 3. [Script Formatting (ScriptKr)](https://github.com/Special-Operation-Decagrammaton/TL-TEXT/wiki/Script-Formatting)
 Technical documentation for the **ScriptKr** logic column. This is essential for translators and editors to understand character slot movements, expressions, screen overlays (`#st`), and advanced engine commands like `#video` or `#timeline`.
+
+#### 4. [Frequently Asked Questions (FAQ)](https://github.com/Special-Operation-Decagrammaton/TL-TEXT/wiki/FAQ)
+Answers common questions regarding repository architecture (`TL-TEXT` vs `RAW-TEXT`), automated `main` branch key filtering, branch pipelines (`en-ori`, `en-ext`, regional fallbacks), and scenario desync/softlocks.
